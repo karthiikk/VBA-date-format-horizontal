@@ -1,6 +1,6 @@
 
 Sub chnge()
-Set mainwb = ThisWorkbook
+Set mainwb = ThisWorkbook 'for current workbook 
 Set mainws = mainwb.Sheets("input")
 Set config = mainwb.Sheets("config")
 Set configrange = config.Range("J1:N10")
