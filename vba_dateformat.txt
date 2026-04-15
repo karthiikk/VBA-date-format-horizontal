@@ -1,6 +1,6 @@
 
 Sub chnge()
-Set mainwb = Workbooks("Attendance macro V.3.xlsm")
+Set mainwb = ThisWorkbook
 Set mainws = mainwb.Sheets("input")
 Set config = mainwb.Sheets("config")
 Set configrange = config.Range("J1:N10")
